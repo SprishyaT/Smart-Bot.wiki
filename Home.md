@@ -56,4 +56,4 @@ Contributions and suggestions are welcome!
 
 If you have ideas or issues, please reach out at:
 
-📧 - tsprishya1@gmail.com or open a discussion on [link to feedback page or form].
+📧 - tsprishya1@gmail.com
